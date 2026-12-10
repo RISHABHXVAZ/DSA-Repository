@@ -234,6 +234,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0918-maximum-sum-circular-subarray](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0918-maximum-sum-circular-subarray) |
 | [0930-binary-subarrays-with-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0930-binary-subarrays-with-sum) |
 | [0943-sum-of-subarray-minimums](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0943-sum-of-subarray-minimums) |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0956-tallest-billboard](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0956-tallest-billboard) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0978-longest-turbulent-subarray](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0978-longest-turbulent-subarray) |
@@ -605,6 +606,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0846-hand-of-straights](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1686-stone-game-vi](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1686-stone-game-vi) |
 | [1833-maximum-ice-cream-bars](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1833-maximum-ice-cream-bars) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -886,6 +888,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | ------- |
 | [0169-majority-element](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0347-top-k-frequent-elements) |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0992-subarrays-with-k-different-integers](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0992-subarrays-with-k-different-integers) |
 | [1189-maximum-number-of-balloons](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1189-maximum-number-of-balloons) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
@@ -909,6 +912,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0455-assign-cookies](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0455-assign-cookies) |
 | [0721-accounts-merge](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0721-accounts-merge) |
 | [0846-hand-of-straights](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0846-hand-of-straights) |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1048-longest-string-chain](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1048-longest-string-chain) |
 | [1094-car-pooling](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1094-car-pooling) |
 | [1202-smallest-string-with-swaps](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1202-smallest-string-with-swaps) |

@@ -1280,6 +1280,7 @@ DSA problems solved in Java with clean and optimized solutions.
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |

@@ -295,6 +295,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2227-sum-of-subarray-ranges](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2227-sum-of-subarray-ranges) |
 | [2353-design-a-food-rating-system](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2353-design-a-food-rating-system) |
+| [2366-minimum-replacements-to-sort-the-array](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2518-number-of-great-partitions](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2518-number-of-great-partitions) |
 | [2536-increment-submatrices-by-one](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2536-increment-submatrices-by-one) |
 | [2747-count-zero-request-servers](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2747-count-zero-request-servers) |
@@ -611,6 +612,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [2126-destroying-asteroids](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2126-destroying-asteroids) |
 | [2132-stamping-the-grid](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2132-stamping-the-grid) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2366-minimum-replacements-to-sort-the-array](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
@@ -870,6 +872,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [1872-stone-game-viii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1872-stone-game-viii) |
 | [1922-count-good-numbers](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1922-count-good-numbers) |
 | [1927-sum-game](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1927-sum-game) |
+| [2366-minimum-replacements-to-sort-the-array](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2965-find-missing-and-repeated-values) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/3345-smallest-divisible-digit-product-i) |

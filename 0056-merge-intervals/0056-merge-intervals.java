@@ -1,28 +1,25 @@
 class Solution {
     public int[][] merge(int[][] intervals) {
         int n = intervals.length;
-        Arrays.sort(intervals, (a,b)->a[0]-b[0]);
-
         List<List<Integer>> ans = new ArrayList<>();
+        Arrays.sort(intervals, (a,b) -> Integer.compare(a[0], b[0]));
         for(int i = 0; i < n; i++){
-            if(ans.isEmpty() || intervals[i][0] > ans.get(ans.size()-1).get(1)){
-                ans.add(Arrays.asList(intervals[i][0], intervals[i][1]));
-                continue;
+            int u = intervals[i][0];
+            int v = intervals[i][1];
+            if(ans.isEmpty() || u > ans.get(ans.size()-1).get(1)){
+                ans.add(new ArrayList<>(Arrays.asList(u, v)));
+            }else{
+                int lastu = ans.get(ans.size()-1).get(0);
+                int lastv = ans.get(ans.size()-1).get(1);
+                ans.set(ans.size()-1, new ArrayList<>(Arrays.asList(lastu, Math.max(lastv, v))));
             }
-
-            List<Integer> last = ans.get(ans.size()-1);
-            last.set(0, Math.min(last.get(0), intervals[i][0]));
-            last.set(1, Math.max(last.get(1), intervals[i][1]));
         }
 
         int[][] res = new int[ans.size()][2];
-        int k = 0;
-        for(List<Integer> temp : ans){
-            res[k][0] = temp.get(0);
-            res[k][1] = temp.get(1);
-            k++; 
+        for(int i = 0; i < res.length; i++){
+            res[i][0] = ans.get(i).get(0);
+            res[i][1] = ans.get(i).get(1);
         }
-
         return res;
     }
 }

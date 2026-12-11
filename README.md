@@ -217,6 +217,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0526-beautiful-arrangement](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0542-01-matrix) |
 | [0546-remove-boxes](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0546-remove-boxes) |
+| [0560-subarray-sum-equals-k](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0560-subarray-sum-equals-k) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0721-accounts-merge](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0721-accounts-merge) |
@@ -349,6 +350,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0460-lfu-cache](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0721-accounts-merge) |
@@ -791,6 +793,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0238-product-of-array-except-self](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0410-split-array-largest-sum) |
 | [0523-continuous-subarray-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0523-continuous-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1004-max-consecutive-ones-iii) |

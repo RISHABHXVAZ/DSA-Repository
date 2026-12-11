@@ -213,6 +213,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0496-next-greater-element-i](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0518-coin-change-ii) |
+| [0523-continuous-subarray-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0523-continuous-subarray-sum) |
 | [0526-beautiful-arrangement](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0542-01-matrix) |
 | [0546-remove-boxes](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0546-remove-boxes) |
@@ -347,6 +348,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0424-longest-repeating-character-replacement](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0424-longest-repeating-character-replacement) |
 | [0460-lfu-cache](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0496-next-greater-element-i) |
+| [0523-continuous-subarray-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0523-continuous-subarray-sum) |
 | [0567-permutation-in-string](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0721-accounts-merge) |
@@ -788,6 +790,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0410-split-array-largest-sum) |
+| [0523-continuous-subarray-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0523-continuous-subarray-sum) |
 | [0930-binary-subarrays-with-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1004-max-consecutive-ones-iii) |
@@ -872,6 +875,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0279-perfect-squares](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0279-perfect-squares) |
 | [0282-expression-add-operators](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0282-expression-add-operators) |
 | [0368-largest-divisible-subset](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0368-largest-divisible-subset) |
+| [0523-continuous-subarray-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0523-continuous-subarray-sum) |
 | [1137-n-th-tribonacci-number](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1140-stone-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1248-count-number-of-nice-subarrays) |
@@ -1321,4 +1325,8 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0494-target-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0494-target-sum) |
 | [0879-profitable-schemes](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0879-profitable-schemes) |
 | [1049-last-stone-weight-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1049-last-stone-weight-ii) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->

@@ -155,6 +155,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0045-jump-game-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0055-jump-game) |
@@ -336,6 +337,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0003-longest-substring-without-repeating-characters](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -552,6 +554,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0038-count-and-say](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0038-count-and-say) |
 | [0044-wildcard-matching](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0044-wildcard-matching) |
+| [0049-group-anagrams](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0068-text-justification) |
 | [0072-edit-distance](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0076-minimum-window-substring) |
@@ -926,6 +929,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0015-3sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0088-merge-sorted-array) |

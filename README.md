@@ -279,6 +279,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1563-stone-game-v](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1563-stone-game-v) |
 | [1584-min-cost-to-connect-all-points](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1584-min-cost-to-connect-all-points) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1631-path-with-minimum-effort](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1631-path-with-minimum-effort) |
 | [1686-stone-game-vi](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1690-stone-game-vii) |
@@ -624,6 +625,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1686-stone-game-vi](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1686-stone-game-vi) |
 | [1833-maximum-ice-cream-bars](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1833-maximum-ice-cream-bars) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -807,6 +809,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [1140-stone-game-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1140-stone-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1872-stone-game-viii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1872-stone-game-viii) |
 | [2055-plates-between-candles](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2055-plates-between-candles) |
@@ -945,6 +948,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [1340-jump-game-v](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1340-jump-game-v) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1589-maximum-sum-obtained-of-any-permutation](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1686-stone-game-vi](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1686-stone-game-vi) |
 | [1755-closest-subsequence-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1755-closest-subsequence-sum) |
 | [1833-maximum-ice-cream-bars](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1833-maximum-ice-cream-bars) |

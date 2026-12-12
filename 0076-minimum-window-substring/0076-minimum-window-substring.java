@@ -1,47 +1,33 @@
 class Solution {
     public String minWindow(String s, String t) {
-        int n = s.length();
-        int m = t.length();
-        if (n < m) return "";
-
-        Map<Character, Integer> mpp = new HashMap<>();
-        for (int i = 0; i < m; i++) {
-            char ch = t.charAt(i);
-            mpp.put(ch, mpp.getOrDefault(ch, 0) + 1);
+        int m = s.length();
+        int n = t.length();
+        Map<Character, Long> mppT = new HashMap<>();
+        for(char ch : t.toCharArray()){
+            mppT.put(ch, mppT.getOrDefault(ch, 0L) + 1L);
         }
 
-        int minlen = Integer.MAX_VALUE;
-        int startIndex = -1;
-
+        Map<Character, Long> mppS = new HashMap<>();
+        long got = 0;
+        long len = Long.MAX_VALUE;
+        String ans = "";
         int i = 0;
-        int count = m; // Tracks total required characters
-
-        for (int j = 0; j < n; j++) {
+        for(int j = 0; j < m; j++){
             char ch = s.charAt(j);
-
-            // If ch is part of t and still needed, reduce count
-            if (mpp.containsKey(ch)) {
-                if (mpp.get(ch) > 0) count--;
-                mpp.put(ch, mpp.get(ch) - 1);
-            }
-
-            // Shrink window while it contains all characters of t
-            while (count == 0) {
-                if (j - i + 1 < minlen) {
-                    minlen = j - i + 1;
-                    startIndex = i;
+            mppS.put(ch, mppS.getOrDefault(ch, 0L) + 1L);
+            if(mppT.containsKey(ch) && mppS.get(ch).equals(mppT.get(ch))) got++;
+            while(i <= j && got == mppT.size()){
+                if(j-i+1 < len){
+                    len = j-i+1;
+                    ans = s.substring(i, j+1);
                 }
-
                 char ch2 = s.charAt(i);
-                if (mpp.containsKey(ch2)) {
-                    mpp.put(ch2, mpp.get(ch2) + 1);
-                    // If count of ch2 becomes > 0, we now lack a needed char
-                    if (mpp.get(ch2) > 0) count++;
-                }
+                if(mppT.containsKey(ch2) && mppT.get(ch2).equals(mppS.get(ch2))) got--;
+                mppS.put(ch2, mppS.get(ch2)-1L);
                 i++;
             }
         }
-
-        return startIndex == -1 ? "" : s.substring(startIndex, startIndex + minlen);
+            
+        return ans;
     }
 }

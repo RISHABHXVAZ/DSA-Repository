@@ -1,28 +1,29 @@
 class Solution {
     void dfs(int i, int j, char[][] grid, boolean[][] vis){
+        int m = grid.length;
+        int n = grid[0].length;
         int[] dx = {1, -1, 0, 0};
         int[] dy = {0, 0, 1, -1};
         vis[i][j] = true;
         for(int k = 0; k < 4; k++){
             int nr = i + dx[k];
             int nc = j + dy[k];
-            if(nr >= 0 && nr < grid.length && nc >= 0 && nc < grid[0].length && grid[nr][nc] == '1' && !vis[nr][nc]){
+            if(nr >= 0 && nr < m && nc >= 0 && nc < n && grid[nr][nc] == '1' && !vis[nr][nc]){
                 dfs(nr, nc, grid, vis);
             }
         }
     }
     public int numIslands(char[][] grid) {
-        int n = grid.length;
-        int m = grid[0].length;
+        int m = grid.length;
+        int n = grid[0].length;
 
-        boolean[][] vis = new boolean[n][m];
-
+        boolean[][] vis = new boolean[m][n];
         int ans = 0;
-        for(int i = 0; i < n; i++){
-            for(int j = 0; j < m; j++){
+        for(int i = 0; i < m; i++){
+            for(int j = 0; j < n; j++){
                 if(grid[i][j] == '1' && !vis[i][j]){
-                    ans = ans+1;
-                    dfs(i,j, grid, vis);
+                    ans++;
+                    dfs(i,j,grid,vis);
                 }
             }
         }

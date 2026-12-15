@@ -1358,4 +1358,12 @@ DSA problems solved in Java with clean and optimized solutions.
 |  |
 | ------- |
 | [2183-count-array-pairs-divisible-by-k](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2183-count-array-pairs-divisible-by-k) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->

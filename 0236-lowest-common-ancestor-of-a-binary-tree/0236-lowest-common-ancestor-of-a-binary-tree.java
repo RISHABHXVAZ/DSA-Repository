@@ -8,15 +8,15 @@
  * }
  */
 class Solution {
+    TreeNode func(TreeNode node, TreeNode p, TreeNode q){
+        if(node == null || node == p || node == q) return node;
+        TreeNode left = func(node.left, p, q);
+        TreeNode right = func(node.right, p, q);
+        if(left != null && right != null) return node;
+        if(left != null) return left;
+        return right;
+    }
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
-        if(root == null) return null;
-        if(root == p || root == q) return root;
-
-        TreeNode left = lowestCommonAncestor(root.left, p, q);
-        TreeNode right = lowestCommonAncestor(root.right, p, q);
-
-        if(left != null && right != null) return root;
-        
-        return left != null ? left : right;
+        return func(root, p, q);
     }
 }

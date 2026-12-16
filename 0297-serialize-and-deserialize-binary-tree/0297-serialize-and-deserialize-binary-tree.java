@@ -8,57 +8,38 @@
  * }
  */
 public class Codec {
+    void preorder(TreeNode root, StringBuilder ans){
+        if(root == null){
+            ans.append("#,");
+            return;
+        }
+        ans.append(root.val).append(",");
+        preorder(root.left, ans);
+        preorder(root.right, ans);
+    }
 
+    TreeNode func(String[] arr, int[] idx){
+        if(idx[0] == arr.length || arr[idx[0]].equals("#")){ 
+            idx[0] += 1;
+            return null;
+        }
+        TreeNode newNode = new TreeNode(Integer.parseInt(arr[idx[0]++]));
+
+        newNode.left = func(arr, idx);
+        newNode.right = func(arr, idx);
+        return newNode;
+    }
     // Encodes a tree to a single string.
     public String serialize(TreeNode root) {
-        StringBuilder sb = new StringBuilder();
-        if(root == null) return "[]";
-
-        Queue<TreeNode> q = new LinkedList<>();
-        q.add(root);
-        while(!q.isEmpty()){
-            int size = q.size();
-
-            for(int i = 0; i < size; i++){
-                TreeNode node = q.poll();
-
-                if(node == null) sb.append("null,");
-                else{
-                    sb.append(node.val).append(",");
-                    q.add(node.left);
-                    q.add(node.right);
-                }
-            }
-        }
-        sb.deleteCharAt(sb.length() - 1);
-        return sb.toString();
+        StringBuilder ans = new StringBuilder();
+        preorder(root, ans);
+        return ans.toString();
     }
 
     // Decodes your encoded data to tree.
     public TreeNode deserialize(String data) {
-        if(data == "[]") return null;
-        String[] s = data.split(",");
-        if(s.length == 0) return null;
-
-        Queue<TreeNode> q = new LinkedList<>();
-        q.add(new TreeNode(Integer.parseInt(s[0])));
-        TreeNode root = q.peek();
-        int k = 0;
-        while(!q.isEmpty() && k < s.length){
-            int size = q.size();
-            for(int i = 0; i < size; i++){
-                TreeNode node = q.poll();
-                k++;
-                node.left = (s[k].equals("null")) ? null : new TreeNode(Integer.parseInt(s[k]));
-                k++;
-                node.right = (s[k].equals("null")) ? null : new TreeNode(Integer.parseInt(s[k]));
-
-                if(node.left != null) q.add(node.left);
-                if(node.right != null) q.add(node.right);
-            }
-        }
-
-        return root;
+        String[] arr = data.split(",");
+        return func(arr, new int[]{0});
     }
 }
 

@@ -431,6 +431,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0680-valid-palindrome-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0680-valid-palindrome-ii) |
 | [1048-longest-string-chain](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1048-longest-string-chain) |
+| [1163-last-substring-in-lexicographical-order](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1163-last-substring-in-lexicographical-order) |
 | [1755-closest-subsequence-sum](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1755-closest-subsequence-sum) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -596,6 +597,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [1092-shortest-common-supersequence](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1092-shortest-common-supersequence) |
 | [1106-parsing-a-boolean-expression](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1106-parsing-a-boolean-expression) |
 | [1143-longest-common-subsequence](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1143-longest-common-subsequence) |
+| [1163-last-substring-in-lexicographical-order](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1163-last-substring-in-lexicographical-order) |
 | [1189-maximum-number-of-balloons](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1202-smallest-string-with-swaps) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
@@ -1381,4 +1383,8 @@ DSA problems solved in Java with clean and optimized solutions.
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lyndon Factorization
+|  |
+| ------- |
+| [1163-last-substring-in-lexicographical-order](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/1163-last-substring-in-lexicographical-order) |
 <!---LeetCode Topics End-->

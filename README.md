@@ -89,6 +89,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0547-number-of-provinces](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0684-redundant-connection](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0743-network-delay-time) |
@@ -223,6 +224,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0546-remove-boxes](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0546-remove-boxes) |
 | [0560-subarray-sum-equals-k](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0560-subarray-sum-equals-k) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0695-max-area-of-island](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0695-max-area-of-island) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0721-accounts-merge](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0733-flood-fill) |
@@ -666,6 +668,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0212-word-search-ii](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0212-word-search-ii) |
 | [0221-maximal-square](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0221-maximal-square) |
 | [0542-01-matrix](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0542-01-matrix) |
+| [0695-max-area-of-island](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0741-cherry-pickup) |
 | [0778-swim-in-rising-water](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0778-swim-in-rising-water) |
@@ -852,6 +855,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0547-number-of-provinces](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0684-redundant-connection](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0743-network-delay-time) |
@@ -1041,6 +1045,7 @@ DSA problems solved in Java with clean and optimized solutions.
 | [0399-evaluate-division](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0684-redundant-connection) |
+| [0695-max-area-of-island](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/RISHABHXVAZ/DSA-Repository/tree/master/0785-is-graph-bipartite) |
